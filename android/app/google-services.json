@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "6015123568",
+    "project_id": "aplikasi-katalog-flutter-367a7",
+    "storage_bucket": "aplikasi-katalog-flutter-367a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:6015123568:android:c15dc02d125eadf976f4b5",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2rkWIlT8cJUkmQBfPfH3FhqsM-vroxWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
